@@ -5,7 +5,7 @@
 <h1 align="center">Claude Brand Kit</h1>
 
 <p align="center">
-  <b>Four Claude Code skills that turn an idea into a finished brand.</b><br />
+  <b>Five Claude Code skills that turn an idea into a finished brand.</b><br />
   Strategy, logo, moodboard, brand guidelines and design tokens — drawn in code, rendered on your own machine.
 </p>
 
